@@ -1,13 +1,13 @@
 {% set name = "pytest-memray" %}
-{% set version = "1.9.0" %}
+{% set version = "1.11.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pytest_memray-{{ version }}.tar.gz
-  sha256: 022562a3c738f7849ae8677c3607029be2c1c79043964a96680d987993da6257
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pytest_memray-{{ version }}.tar.gz
+  sha256: d40a7914f63cf53d9cd3d1ed5bdaeb9039dde4821d80054fd678f3d4f2c1f13d
 
 build:
   noarch: python
